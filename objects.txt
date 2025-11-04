@@ -84,8 +84,11 @@ blender
 book
 clock
 vase
-scissors
+scissor
 teddy bear
 hair drier
 toothbrush
 hair brush
+ruler
+pen
+pencil
